@@ -1,3 +1,1 @@
 # projektowanie_obiektowe_bartlomiej_krol
-# projektowanie_obiektowe_bartlomiej_krol
-# projektowanie_obiektowe_bartlomiej_krol
